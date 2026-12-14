@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#556B2F">
+  <title>Para More ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Gochi+Hand&family=Pinyon+Script&family=Quicksand:wght@400;500;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Controles globales -->
+  <button class="volver" id="btnVolver" type="button">← Menú</button>
+
+  <button class="sonido" id="btnSonido" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/>
+      <path class="sonido__onda" d="M15.5 9a4 4 0 0 1 0 6"/>
+      <path class="sonido__onda" d="M18.5 6.5a8 8 0 0 1 0 11"/>
+      <path class="sonido__cruz" d="M16 9l5 6M21 9l-5 6"/>
+    </svg>
+    <span id="textoSonido">Sonido apagado</span>
+  </button>
+
+  <main>
+
+    <!-- ============ PORTADA ============ -->
+    <section class="pantalla pantalla--inicio is-active" id="portada" aria-label="Portada">
+      <div class="cuerpo portada__cuerpo">
+        <button class="portada__ramo" id="btnRamo" type="button" aria-label="Abrir el ramo y entrar al menú">
+          <img src="assets/ramo.png" alt="">
+        </button>
+        <p class="portada__texto">Que nunca te falten<br>motivos para florecer.</p>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ DE FLORES ============ -->
+    <section class="pantalla pantalla--menu" id="menu" aria-labelledby="tituloMenu">
+      <div class="cuerpo">
+        <header class="menu__cabecera">
+          <h1 class="menu__titulo" id="tituloMenu">Elegí una carpeta</h1>
+          <p class="menu__subtitulo">Cada una guarda algo distinto. Tocá para abrirla.</p>
+        </header>
+
+        <nav class="flores" aria-label="Secciones">
+
+          <button class="flor-carpeta flor-carpeta--carta" type="button" data-destino="carta">
+            <svg class="flor-carpeta__forma" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+              <g class="flor-carpeta__petalos">
+                <ellipse cx="100" cy="52" rx="32" ry="44"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(60 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(120 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(180 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(240 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(300 100 100)"/>
+              </g>
+              <circle class="flor-carpeta__centro" cx="100" cy="100" r="56"/>
+              <circle class="flor-carpeta__costura" cx="100" cy="100" r="47"/>
+            </svg>
+            <span class="flor-carpeta__texto">
+              <span class="flor-carpeta__nombre">Carta</span>
+              <span class="flor-carpeta__frase">para leer despacio</span>
+            </span>
+          </button>
+
+          <button class="flor-carpeta flor-carpeta--frases" type="button" data-destino="frases">
+            <svg class="flor-carpeta__forma" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+              <g class="flor-carpeta__petalos">
+                <ellipse cx="100" cy="52" rx="32" ry="44"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(60 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(120 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(180 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(240 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(300 100 100)"/>
+              </g>
+              <circle class="flor-carpeta__centro" cx="100" cy="100" r="56"/>
+              <circle class="flor-carpeta__costura" cx="100" cy="100" r="47"/>
+            </svg>
+            <span class="flor-carpeta__texto">
+              <span class="flor-carpeta__nombre">Frases</span>
+              <span class="flor-carpeta__frase">palabras prestadas</span>
+            </span>
+          </button>
+
+          <button class="flor-carpeta flor-carpeta--musica" type="button" data-destino="musica">
+            <svg class="flor-carpeta__forma" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+              <g class="flor-carpeta__petalos">
+                <ellipse cx="100" cy="52" rx="32" ry="44"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(60 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(120 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(180 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(240 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(300 100 100)"/>
+              </g>
+              <circle class="flor-carpeta__centro" cx="100" cy="100" r="56"/>
+              <circle class="flor-carpeta__costura" cx="100" cy="100" r="47"/>
+            </svg>
+            <span class="flor-carpeta__texto">
+              <span class="flor-carpeta__nombre">Música</span>
+              <span class="flor-carpeta__frase">tres canciones</span>
+            </span>
+          </button>
+
+          <button class="flor-carpeta flor-carpeta--sorpresa" type="button" data-destino="sorpresa">
+            <svg class="flor-carpeta__forma" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+              <g class="flor-carpeta__petalos">
+                <ellipse cx="100" cy="52" rx="32" ry="44"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(60 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(120 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(180 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(240 100 100)"/>
+                <ellipse cx="100" cy="52" rx="32" ry="44" transform="rotate(300 100 100)"/>
+              </g>
+              <circle class="flor-carpeta__centro" cx="100" cy="100" r="56"/>
+              <circle class="flor-carpeta__costura" cx="100" cy="100" r="47"/>
+            </svg>
+            <span class="flor-carpeta__texto">
+              <span class="flor-carpeta__nombre">Sorpresa</span>
+              <span class="flor-carpeta__frase">kit de emergencia</span>
+            </span>
+          </button>
+
+        </nav>
+
+        <p class="menu__pie">Abriste las cuatro. Volvé cuando quieras ♡</p>
+      </div>
+    </section>
+
+    <!-- ============ CARTA ============ -->
+    <section class="pantalla pantalla--carta" id="carta" aria-labelledby="tituloCarta">
+      <div class="cuerpo carta__cuerpo">
+
+        <div class="carta__columna carta__columna--izq">
+          <h2 class="carta__titulo" id="tituloCarta">More:</h2>
+          <p>Qué lindo que, a pesar de las vueltas que da la vida, hayamos podido encontrarnos nuevamente.</p>
+          <p>No todas las historias tienen caminos fáciles, y creo que la nuestra es un poquito de eso. Pasamos por momentos que quizás nos hicieron tomar distancia, pero también supimos sanar, dejar atrás lo que dolía y darnos otra oportunidad. Y me alegra muchísimo que así haya sido.</p>
+          <p>Sos una persona con una energía admirable, de esas que hacen que cualquier plan parezca una buena idea. Siempre dispuesta a sumarte, a reírte y a vivir cada momento. Nunca pierdas esa chispa que te caracteriza, ni esa sensibilidad que te hace ser tan especial.</p>
+        </div>
+
+        <div class="carta__columna carta__columna--derecha">
+          <p>Quiero que sepas que valoro mucho haberte recuperado en mi vida y todos los momentos que compartimos. Espero que nunca te falten motivos para sonreír, personas que te cuiden tanto como vos merecés y aventuras a las que puedas decirles que sí.</p>
+          <p>Gracias por volver a coincidir, por tu compañía y por ser parte de este año. Ojalá todavía nos queden muchísimos recuerdos por construir, planes improvisados y risas que nos hagan doler la panza.</p>
+          <p>Te quiero mucho. Y si algo me deja este año, es la certeza de que algunas personas merecen una segunda oportunidad en nuestra historia.</p>
+          <p class="carta__firma">— Nay</p>
+          <img class="carta__conejo" src="assets/conejo-abrigo.png" alt="" aria-hidden="true">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ FRASES ============ -->
+    <section class="pantalla pantalla--frases" id="frases" aria-label="Frases">
+      <div class="cuerpo frases__cuerpo">
+
+        <img class="frases__sapito" src="assets/sapito.png" alt="" aria-hidden="true">
+        <img class="frases__tulipanes" src="assets/tulipanes.png" alt="" aria-hidden="true">
+
+        <blockquote class="frase frase--1">
+          <p>Quien siente mucho, pierde al no<br>encontrar las palabras, entonces no<br>habla y esa es su condena.</p>
+          <footer>-Alejandra Pizarnik</footer>
+        </blockquote>
+
+        <blockquote class="frase frase--2">
+          <p>Toqué tantas veces el fondo que, cada<br>vez que bajo, ya sé que mañana subiré</p>
+          <footer>-Jorge Luis Borges</footer>
+        </blockquote>
+
+      </div>
+    </section>
+
+    <!-- ============ MÚSICA ============ -->
+    <section class="pantalla pantalla--musica" id="musica" aria-labelledby="tituloMusica">
+      <div class="cuerpo musica__cuerpo">
+
+        <div class="disco">
+          <img src="assets/vinilo.png" alt="">
+
+          <svg class="brazo" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+            <path class="brazo__arco" d="M140 250 A300 300 0 0 1 672 273"/>
+            <path class="brazo__cola" d="M672 273 Q700 380 684 466"/>
+            <circle class="brazo__pivote" cx="672" cy="273" r="24"/>
+            <circle class="brazo__pivote-centro" cx="672" cy="273" r="8"/>
+            <rect class="brazo__cabeza" x="664" y="458" width="42" height="26" rx="5" transform="rotate(12 685 471)"/>
+          </svg>
+
+          <span class="control control--play" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 6.5v11l9-5.5z"/></svg>
+          </span>
+          <span class="control control--pausa" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="7" y="6" width="3.5" height="12" rx="1"/><rect x="13.5" y="6" width="3.5" height="12" rx="1"/></svg>
+          </span>
+        </div>
+
+        <div class="playlist">
+          <h2 class="playlist__titulo" id="tituloMusica">PLAYLIST!</h2>
+
+          <ul class="pistas">
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-hasta-la-raiz.jpg" alt="Portada de Hasta la Raíz, edición especial, de Natalia Lafourcade">
+                <div>
+                  <h3 class="pista__titulo">Hasta la Raíz</h3>
+                  <p class="pista__artista">Natalia Lafourcade</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/3lGMtkONrZdJ8kTCg6KIFf"
+                title="Hasta la Raíz, de Natalia Lafourcade, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-solstis.jpg" alt="Portada de Solstis, de León Larregui">
+                <div>
+                  <h3 class="pista__titulo">Brillas</h3>
+                  <p class="pista__artista">León Larregui</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/0SRddBTphQwQcfqw4Br1uX"
+                title="Brillas, de León Larregui, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+
+            <li class="pista">
+              <div class="pista__cabecera">
+                <img class="pista__portada" src="assets/portada-cancion-de-mierda.jpg" alt="Portada de Canción de mierda, de Mon Laferte">
+                <div>
+                  <h3 class="pista__titulo">Canción de mierda</h3>
+                  <p class="pista__artista">Mon Laferte</p>
+                </div>
+              </div>
+              <iframe class="pista__reproductor"
+                src="https://open.spotify.com/embed/track/0YGXxFDEGNSlW1djyBtU0V"
+                title="Canción de mierda, de Mon Laferte, en Spotify"
+                loading="lazy"
+                allow="encrypted-media; clipboard-write; picture-in-picture"></iframe>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ SORPRESA: ROMPECABEZAS ============ -->
+    <section class="pantalla pantalla--sorpresa" id="sorpresa" aria-labelledby="tituloSorpresa">
+      <div class="cuerpo sorpresa__cuerpo">
+
+        <header class="sorpresa__cabecera">
+          <p class="sorpresa__etiqueta">Sorpresa</p>
+          <h2 class="sorpresa__titulo" id="tituloSorpresa">Armá el rompecabezas</h2>
+          <p class="sorpresa__ayuda">Tocá una pieza que esté al lado del espacio vacío para moverla.</p>
+        </header>
+
+        <div class="rompecabezas">
+          <div class="rompecabezas__tablero" id="tablero" aria-label="Rompecabezas de 3 por 3"></div>
+        </div>
+
+        <p class="sorpresa__contador" aria-live="polite">Movimientos: <span id="movimientos">0</span></p>
+
+        <div class="sorpresa__final" id="final" aria-live="polite">
+          <p class="sorpresa__mensaje">Que nunca te falten motivos para florecer.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Capa para la lluvia final -->
+  <div class="lluvia" id="lluvia" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
